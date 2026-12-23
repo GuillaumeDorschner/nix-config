@@ -116,6 +116,7 @@
         "git.closeDiffOnOperation" = true;
         "git.enableSmartCommit" = true;
         "workbench.sideBar.location" = "right";
+        "workbench.secondarySideBar.defaultVisibility" = "hidden";
         "workbench.iconTheme" = "material-icon-theme";
         "workbench.editorAssociations" = {
           "*.pdf" = "latex-workshop-pdf-hook";
