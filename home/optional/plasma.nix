@@ -132,9 +132,15 @@ in
     windows = {
       allowWindowsToRememberPositions = true;
     };
-    kwin.virtualDesktops = {
-      number = 4;
-      rows = 2;
+    kwin = {
+      virtualDesktops = {
+        number = 4;
+        rows = 2;
+      };
+      nightLight = {
+        enable = true;
+        temperature.night = 4300;
+      };
     };
     configFile = {
       "kwinrc"."Plugins"."myscriptEnabled" = true;
