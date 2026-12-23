@@ -89,3 +89,5 @@ pam = {
 ### LUKS
 
 # TODO: make luks on pc and doc
+
+# TODO: KDE virtual desktop add a row to have a 2x2 square

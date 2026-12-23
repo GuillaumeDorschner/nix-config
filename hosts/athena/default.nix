@@ -8,7 +8,7 @@
     ../../nixos/core
     ../../nixos/optional/plasma.nix
     ../../nixos/users/guillaume
-    inputs.mysecrets.nixosModules.default
+    inputs.mysecrets.nixosModules.default # TODO: Why is it here? And can you make it global for all PCs if they need it?
   ];
 
   home-manager = {
