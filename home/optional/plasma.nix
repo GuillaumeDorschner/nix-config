@@ -132,6 +132,10 @@ in
     windows = {
       allowWindowsToRememberPositions = true;
     };
+    kwin.virtualDesktops = {
+      number = 4;
+      rows = 2;
+    };
     configFile = {
       "kwinrc"."Plugins"."myscriptEnabled" = true;
       "dolphinrc" = {
