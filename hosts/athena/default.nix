@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  system.stateVersion = "25.11";
+  system.stateVersion = "26.11";
 
   imports = [
     ./hardware-configuration.nix

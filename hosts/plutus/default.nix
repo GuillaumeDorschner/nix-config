@@ -13,5 +13,5 @@
     users.guillaume = import ../../home/common; # add the dawrin modules
   };
 
-  system.stateVersion = "25.11"; # ??? linux version so remove for dawrin ?
+  system.stateVersion = "26.11"; # TODO: linux version so remove for dawrin ?
 }
