@@ -102,7 +102,7 @@
           };
         };
         "extensions.autoCheckUpdates" = true;
-        "extensions.autoUpdate" = true;
+        "extensions.autoUpdate" = "on";
         "chat.enabled" = false;
         "chat.agent.enabled" = false;
         "chat.commandCenter.enabled" = false;
