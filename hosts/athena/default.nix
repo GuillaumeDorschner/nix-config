@@ -14,6 +14,7 @@
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
+    extraSpecialArgs = { inherit inputs; };
     sharedModules = [ inputs.plasma-manager.homeModules.plasma-manager ];
     users.guillaume = import ../../home/users/guillaume;
   };

@@ -5,7 +5,7 @@
 
   environment.systemPackages = with pkgs; [
     # Software
-    libreoffice-qt6-fresh
+    libreoffice-qt-stable
     wireshark
     vlc
     cider-2

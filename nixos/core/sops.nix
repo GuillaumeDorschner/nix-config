@@ -54,6 +54,8 @@ in
         owner = "${user}";
         mode = "0600";
       };
+      "ai/anthropic_api_key".owner = "guillaume";
+      "ai/openai_api_key".owner = "guillaume";
     };
   };
 }

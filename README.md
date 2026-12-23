@@ -3,12 +3,17 @@
 Here is my personal nix config, in there i use the following feature:
 
 - sops
-- home-manager (dotfiles config)
+- home-manager
 - plasma-manager
 - flake-part
 - import-tree
-- nix-darwin (futur)
-- secret github for secret things
+
+TODO:
+
+- PI AGENT
+- nix-darwin
+- brave/safari bookmark
+- LUKS encryption
 
 ### Tree
 
@@ -20,54 +25,23 @@ Here is my personal nix config, in there i use the following feature:
 │   │   └── wallpaper.jpeg
 │   ├── athena-nixos.qcow2
 │   ├── darwin
-│   │   ├── core.nix
-│   │   └── homebrew.nix
 │   ├── flake.lock
 │   ├── flake.nix
-│   ├── guillaume-nixos.qcow2
 │   ├── home
 │   │   ├── core
-│   │   │   ├── default.nix
-│   │   │   ├── git.nix
-│   │   │   ├── ssh.nix
-│   │   │   ├── tmux.nix
-│   │   │   ├── vim.nix
-│   │   │   └── zsh.nix
 │   │   ├── optional
-│   │   │   ├── brave.nix
-│   │   │   ├── plasma.nix
-│   │   │   └── vscode.nix
 │   │   └── users
 │   │       └── guillaume
-│   │           └── default.nix
 │   ├── hosts
 │   │   ├── ares
-│   │   │   └── default.nix
 │   │   ├── athena
-│   │   │   ├── default.nix
-│   │   │   └── hardware-configuration.nix
 │   │   └── plutus
-│   │       └── default.nix
 │   ├── justfile
 │   ├── nixos
 │   │   ├── core
-│   │   │   ├── audio.nix
-│   │   │   ├── boot.nix
-│   │   │   ├── default.nix
-│   │   │   ├── locale.nix
-│   │   │   ├── networking.nix
-│   │   │   ├── nix.nix
-│   │   │   ├── packages.nix
-│   │   │   ├── security.nix
-│   │   │   ├── sops.nix
-│   │   │   ├── virtualisation.nix
-│   │   │   └── yubikey.nix
 │   │   ├── optional
-│   │   │   ├── gaming.nix
-│   │   │   └── plasma.nix
 │   │   └── users
 │   │       └── guillaume
-│   │           └── default.nix
 │   ├── README.md
 │   └── scripts
 │       ├── bootstrap.sh
