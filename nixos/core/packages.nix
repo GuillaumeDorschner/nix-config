@@ -71,11 +71,12 @@
     nodejs_24
     # DevOps
     kubectl
-    kubernetes-helm
-    k9s
-    kubectl-explore
     minikube
     kind
+    k9s
+    kubernetes-helm
+    kubectl-explore
+    kubectx
     ansible
     vagrant
     opentofu
