@@ -10,6 +10,9 @@
     kernelPackages = pkgs.linuxPackages_latest;
   };
 
+  # Fix SDDM login loop after long sleep: watchdog kills logind on resume
+  systemd.services.systemd-logind.serviceConfig.WatchdogSec = 0;
+
   # disable hibernation make nixos freeze if encrypted
   services.logind.settings.Login = {
     HandleHibernateKey = "ignore";
