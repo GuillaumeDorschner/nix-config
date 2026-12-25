@@ -78,10 +78,10 @@
     },
     "mysecrets": {
       "locked": {
-        "lastModified": 1798018645,
-        "narHash": "sha256-y6jGOgISbhrHuA/s5tMjYCezcPu/rqlwcPXkZAkWryQ=",
+        "lastModified": 1798210818,
+        "narHash": "sha256-SppwmB3rK3wsfa0uViZ5mPU3esxv5vNPoefv2AqEQeU=",
         "ref": "main",
-        "rev": "c4c4a7d04e5d77a0ebff4b5af8b0196a42804967",
+        "rev": "b4e3b2ec785c2ed7570b488aebefaafe79f0735e",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/GuillaumeDorschner/nix-secrets.git"
